@@ -1,0 +1,7 @@
+flask
+pywebio
+gunicorn
+gevent
+gevent-websocket
+pandas
+numpy
